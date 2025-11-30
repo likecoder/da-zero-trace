@@ -1,0 +1,213 @@
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:02:52
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:05:19
+Original Path: test_file.txt
+Algorithm: Zero Overwrite
+Status: FAILED
+Error: Operation cancelled by user
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:05:19
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:06:49
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:07:05
+Original Path: test_file.txt
+Algorithm: Zero Overwrite
+Status: SUCCESS
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:07:05
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:07:46
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:07:52
+Original Path: oGpFxJjkqAlf4SJa.txt
+Algorithm: Zero Overwrite
+Status: SUCCESS
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:07:52
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:12:23
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:12:23
+Original Path: test_file.txt
+Algorithm: Zero Overwrite
+Status: SUCCESS
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:12:23
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:18:16
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:18:21
+Original Path: test.txt
+Algorithm: Zero Overwrite
+Status: SUCCESS
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:18:21
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:23:07
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:23:07
+Original Path: test_file.txt
+Algorithm: Zero Overwrite
+Status: FAILED
+Error: filesystem error: cannot get file size: No such file or directory [test_file.txt]
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:23:07
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:24:58
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:24:58
+Original Path: test_file.txt
+Algorithm: Zero Overwrite
+Status: FAILED
+Error: filesystem error: directory iterator cannot open directory: Not a directory []
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:24:58
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:27:26
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:27:26
+Original Path: test_file.txt
+Algorithm: Zero Overwrite
+Status: SUCCESS
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:27:26
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:28:04
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:28:08
+Original Path: X9WrkgcTmgYTa9xn.txt
+Algorithm: Zero Overwrite
+Status: SUCCESS
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:28:08
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:28:19
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:28:23
+Original Path: N9v9tYAdsCVQyDJq.txt
+Algorithm: Zero Overwrite
+Status: FAILED
+Error: Operation cancelled by user
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:28:23
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:28:27
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:28:32
+Original Path: N9v9tYAdsCVQyDJq.txt
+Algorithm: Zero Overwrite
+Status: FAILED
+Error: Operation cancelled by user
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:28:32
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:28:39
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:28:41
+Original Path: N9v9tYAdsCVQyDJq.txt
+Algorithm: Zero Overwrite
+Status: SUCCESS
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:28:41
+======================================
+
+
+=== File Shredder Session Started ===
+Timestamp: 2025-11-30 21:28:49
+========================================
+
+--- Shred Operation ---
+Timestamp: 2025-11-30 21:28:55
+Original Path: R4KGRBOtnXU6Mr5F.txt
+Algorithm: Zero Overwrite
+Status: SUCCESS
+------------------------
+
+=== File Shredder Session Ended ===
+Timestamp: 2025-11-30 21:28:55
+======================================
+
